@@ -1,0 +1,2 @@
+# dictionary_manage_system_front
+dictionary_manage_system_front
